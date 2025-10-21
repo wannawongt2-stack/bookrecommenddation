@@ -6,7 +6,7 @@
   transition: box-shadow 0.3s ease;  /* เพิ่ม transition เวลามี hover */
 }
 .sea-background {
-  background-image: url("../Images/seaheart.jpg");
+  background-image: url("../images/seaheart.jpg");
   background-size: cover;
   background-position: center;
   height: 650px;
